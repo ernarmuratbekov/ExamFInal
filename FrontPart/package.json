@@ -1,0 +1,21 @@
+{
+  "name": "lms-full-stack",
+  "version": "1.0.0",
+  "description": "Full-stack LMS application",
+  "scripts": {
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm start"
+  },
+  "keywords": [
+    "lms",
+    "mongodb",
+    "express",
+    "react"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
